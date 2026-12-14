@@ -1,0 +1,37 @@
+[
+  {
+    "tool": "human_shape",
+    "args": {
+      "controls": {
+        "height_cm": 176,
+        "muscle": 0.2,
+        "shoulders": 0.15
+      }
+    }
+  },
+  {
+    "tool": "human_rig",
+    "args": {
+      "profile": "game_engine"
+    }
+  },
+  {
+    "tool": "human_weights",
+    "args": {
+      "mode": "check"
+    }
+  },
+  {
+    "tool": "human_retarget",
+    "args": {
+      "clip": "walk",
+      "dry_run": true
+    }
+  },
+  {
+    "tool": "human",
+    "args": {
+      "action": "status"
+    }
+  }
+]

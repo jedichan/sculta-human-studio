@@ -1,0 +1,31 @@
+[package]
+name = "sculta-human-studio"
+version = "0.4.7-human.1"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Local character shaping, rigging, skin painting and retargeting with CLI, browser and MCP tools"
+repository = "https://github.com/jedichan/sculta-human-studio"
+publish = false
+default-run = "sculta"
+autobins = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "sculta"
+path = "src/cli.rs"
+
+[[bin]]
+name = "sculta-mcp"
+path = "src/mcp.rs"
+
+[dependencies]
+sculta-core = { path = "generated/engine/crates/sculta-core" }
+sculta-lang = { path = "generated/engine/crates/sculta-lang" }
+serde_json = { version = "1.0", features = ["float_roundtrip"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"
